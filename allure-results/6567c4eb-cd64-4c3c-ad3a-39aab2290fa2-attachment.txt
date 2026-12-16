@@ -1,0 +1,6 @@
+Application is opened successfully
+Login is done successfully
+Waited for 3 seconds
+New Employee is added successfully
+Waited for 3 seconds
+Logout is done successfully
